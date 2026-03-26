@@ -1,0 +1,60 @@
+# 🔥 Git
+
+.git
+.gitignore
+
+# 🔥 Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔥 Virtual env
+
+.env
+.venv/
+venv/
+env/
+.pyenv
+.pyenv/
+
+# 🔥 Local development files
+
+docker-compose.yml
+readme.txt
+
+# 🔥 Django
+
+db.sqlite3
+media/
+staticfiles/
+
+# 🔥 Tests
+
+tests/
+*.test.py
+
+# 🔥 Logs
+
+*.log
+
+# 🔥 IDE
+
+.vscode/
+.idea/
+
+# 🔥 OS files
+
+.DS_Store
+Thumbs.db
+
+# 🔥 Helm (optional - exclude if not needed in image)
+
+helm/
+
+# 🔥 Secrets 🚨
+
+.env.*
+*.pem
+*.key

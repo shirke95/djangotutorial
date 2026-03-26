@@ -1,0 +1,139 @@
+# ==============================
+
+# 🔥 PYTHON
+
+# ==============================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# ==============================
+
+# 🔥 VIRTUAL ENV
+
+# ==============================
+
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# ==============================
+
+# 🔥 DJANGO
+
+# ==============================
+
+*.log
+db.sqlite3
+media/
+staticfiles/
+
+# ==============================
+
+# 🔥 DJANGO MIGRATIONS (optional)
+
+# Comment this if you want migrations in repo
+
+# ==============================
+
+# */migrations/*
+
+# !*/migrations/**init**.py
+
+# ==============================
+
+# 🔥 DOCKER
+
+# ==============================
+
+*.pid
+*.seed
+*.pid.lock
+
+# ==============================
+
+# 🔥 HELM / K8s
+
+# ==============================
+
+*.tgz
+helm/*.log
+helm/*
+
+# If you create separate prod values file
+
+values-prod.yaml
+
+# ==============================
+
+# 🔥 SECRETS 🚨 (VERY IMPORTANT)
+
+# ==============================
+
+*.pem
+*.key
+*.crt
+secrets.yaml
+
+# ==============================
+
+# 🔥 IDE / EDITOR
+
+# ==============================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+
+# 🔥 OS FILES
+
+# ==============================
+
+.DS_Store
+Thumbs.db
+
+# ==============================
+
+# 🔥 TEST / COVERAGE
+
+# ==============================
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ==============================
+
+# 🔥 BUILD FILES
+
+# ==============================
+
+dist/
+build/
+*.egg-info/
+
+# ==============================
+
+# 🔥 LOGS
+
+# ==============================
+
+logs/
+*.log
+
+# ==============================
+
+# 🔥 OPTIONAL (FRONTEND FUTURE)
+
+# ==============================
+
+node_modules/
+npm-debug.log
+yarn-error.log
